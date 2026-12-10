@@ -2,6 +2,8 @@
 
 Practice repository for the 261361 self-study session **DevOps, CI/CD and delivery metrics**.
 
+Hello
+
 | Path | What it is |
 | --- | --- |
 | `src/clash.js` | `hasClash()`: do two class sessions clash? |
